@@ -65,8 +65,7 @@ export default function WorkReel() {
       <div className="wrap shead" style={{ paddingTop: 'clamp(110px, 12vw, 160px)' }}>
         <SplitTitle id="work-title" text="Work" />
         <p>
-          {N} projects: two real clients, two example sites, an AI setup, and nine free demos I built to show local
-          owners what theirs could look like.
+          {N} projects: two real clients, four example sites for made-up businesses, and an AI setup.
         </p>
       </div>
 

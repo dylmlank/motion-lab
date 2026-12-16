@@ -4,7 +4,9 @@ import { projects } from '../data/site.js';
 import { useScenePlayer } from '../scenePlayer.js';
 
 const img = (p) => `${import.meta.env.BASE_URL}work/${p.img}`;
-const ROWS = [projects.slice(0, 5), projects.slice(5, 10), projects.slice(10)];
+// Every row shows every project, each starting at a different one
+const turn = (n) => [...projects.slice(n), ...projects.slice(0, n)];
+const ROWS = [turn(0), turn(2), turn(4)];
 const ZOOM = 42;
 
 function Row({ list, p, dir }) {
@@ -84,7 +86,7 @@ export default function Portal() {
           <rect width="1000" height="600" mask="url(#portal-cut)" className="portal__fill" />
         </motion.svg>
         <motion.p className="portal__hint label" style={{ opacity: hint }}>
-          14 projects. Scroll into the work ↓
+          {projects.length} projects. Scroll into the work ↓
         </motion.p>
       </div>
     </div>

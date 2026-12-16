@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
-import { contact, projects } from '../data/site.js';
+import { contact, plans, projects } from '../data/site.js';
 import { useScenePlayer } from '../scenePlayer.js';
 
 const names = (kind) => projects.filter((p) => p.kind === kind).map((p) => p.name);
@@ -18,8 +18,8 @@ const CREDITS = [
   ['Type', 'Anton · JetBrains Mono · Fraunces · Doto'],
   ['Filmed on location', contact.place],
   ['Runtime', 'Live in 1–2 weeks'],
-  ['Tickets', 'From $799'],
-];
+  ['Tickets', `From ${plans[0].price}`],
+].filter((row) => row.length > 1);
 
 function List() {
   return (

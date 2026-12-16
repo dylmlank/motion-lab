@@ -32,18 +32,11 @@ export const services = [
 export const projects = [
   { name: 'V&M Motor Care', kind: 'client', type: 'Auto Detailing', place: 'Issaquah, WA', img: 'vandm-motor-care.jpg', href: live('vandm'), note: 'Full site: service packages, pricing, photo gallery, reviews and contact.' },
   { name: 'Sammamish Mobile Detailing', kind: 'client', type: 'Mobile Detailing', place: 'Sammamish, WA', img: 'sammamish-detailing.jpg', href: live('sammamish'), note: '"We come to you" detailing: services, how it works, service area and booking.' },
+  { name: 'Midnight Broth', kind: 'example', type: 'Ramen Bar', place: 'Example', img: 'midnight-broth.jpg', href: live('midnight-broth'), note: 'A late-night ramen bar, fictional. Scroll and the bowl builds itself, then the menu slides past sideways.' },
+  { name: 'Ironcrest Roofing', kind: 'example', type: 'Roofing', place: 'Example', img: 'ironcrest-roofing.jpg', href: live('ironcrest-roofing'), note: 'A roofer, fictional. A storm hero, a roof that goes up shingle by shingle as you scroll, and a before/after slider.' },
+  { name: 'Velvet Chrome', kind: 'example', type: 'Hair Studio', place: 'Example', img: 'velvet-chrome.jpg', href: live('velvet-chrome'), note: 'A hair studio, fictional. Flowing strands that part around your cursor and a color picker that recolors the whole site.' },
   { name: 'Hearth & Crumb', kind: 'example', type: 'Café & Bakery', place: 'Example', img: 'cafe-example.jpg', href: live('cafe'), note: 'A design example for a fictional café, not a real client.' },
-  { name: 'Evergreen & Co.', kind: 'example', type: 'Landscaping', place: 'Example', img: 'landscaping-example.jpg', href: live('landscaping'), note: 'A design example for a fictional landscaper, not a real client.' },
   { name: 'Lead Catcher', kind: 'ai', type: 'AI follow-up', place: 'Demo', img: 'lead-catcher.jpg', href: null, note: 'Missed a call? The customer gets a text back in seconds. Claude sorts what they need, flags emergencies and sends the owner a daily summary.' },
-  { name: "Sam's Noodle Town", kind: 'demo', type: 'Restaurant', place: 'Carnation, WA', img: 'sams-noodle-town.jpg', href: live('demos/sams-noodle-town') },
-  { name: 'Ehigh Construction', kind: 'demo', type: 'Home Remodeling', place: 'Redmond, WA', img: 'ehigh-construction.jpg', href: live('demos/ehigh-construction') },
-  { name: 'Stillwater Store', kind: 'demo', type: 'Gas Station', place: 'Carnation, WA', img: 'stillwater-store.jpg', href: live('demos/stillwater-store') },
-  { name: 'Country Rose Hair', kind: 'demo', type: 'Hair Salon', place: 'Carnation, WA', img: 'country-rose-hair.jpg', href: live('demos/country-rose-hair') },
-  { name: 'PHD Landscape Maintenance', kind: 'demo', type: 'Landscape Maintenance', place: 'Fall City, WA', img: 'phd-landscape-maintenance-corporation.jpg', href: live('demos/phd-landscape-maintenance-corporation') },
-  { name: 'PC Doctor', kind: 'demo', type: 'Computer Repair', place: 'Redmond, WA', img: 'pc-doctor.jpg', href: live('demos/pc-doctor') },
-  { name: 'Toppers', kind: 'demo', type: 'Hair Salon', place: 'Redmond, WA', img: 'toppers.jpg', href: live('demos/toppers') },
-  { name: 'Trim & Cut Gardening', kind: 'demo', type: 'Gardening', place: 'Carnation, WA', img: 'trim-cut-gardening-services.jpg', href: live('demos/trim-cut-gardening-services') },
-  { name: 'Evergreen Roofing Experts', kind: 'demo', type: 'Roofing Contractor', place: 'Carnation, WA', img: 'evergreen-roofing-experts.jpg', href: live('demos/evergreen-roofing-experts') },
 ];
 
 export const kindLabel = {
@@ -54,8 +47,8 @@ export const kindLabel = {
 };
 
 export const plans = [
-  { name: 'Starter', price: '$799–$999', unit: 'one-time', time: 'About 1 week', items: ['1-page website', 'Mobile-friendly design', 'Contact info, hours & map', 'Basic search engine setup'] },
-  { name: 'Business', price: '$1,299–$1,599', unit: 'one-time', time: 'About 2 weeks', items: ['Up to 5 pages', 'Custom design matched to your brand', 'Contact / quote-request form', 'Google Business Profile setup', 'Photo gallery & social links'], tag: 'Most popular' },
+  { name: 'Starter', price: '$499', unit: 'launch price, first 3 clients', time: 'About 1 week', items: ['1-page website', 'Mobile-friendly design', 'Contact info, hours & map', 'Basic search engine setup'] },
+  { name: 'Business', price: '$899', unit: 'launch price, first 3 clients', time: 'About 2 weeks', items: ['Up to 5 pages', 'Custom design matched to your brand', 'Contact / quote-request form', 'Google Business Profile setup', 'Photo gallery & social links'], tag: 'Most popular' },
   { name: 'Custom', price: 'from $1,999', unit: 'quoted per project', time: 'Quoted up front', items: ['Everything in Business', 'Online booking or ordering', 'Larger sites (6+ pages)', 'Special features on request'] },
   { name: 'Care plan', price: '$49/mo', unit: 'monthly', time: 'Ongoing', items: ['Hosting management', 'Content updates', 'Backups', 'Priority support'] },
   { name: 'Google profile fix', price: '$299', unit: 'one-time', time: 'A few days', items: ['Audit of your Google Business Profile', 'Written report of what to fix', 'Fixes made for you'] },
