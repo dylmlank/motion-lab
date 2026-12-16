@@ -4,7 +4,6 @@ import { steps } from '../data/site.js';
 import { ease } from '../motion.js';
 import SplitTitle from '../components/SplitTitle.jsx';
 import Float from '../components/Float.jsx';
-import { useScenePlayer } from '../scenePlayer.js';
 
 const INTRO = 'From first call to launch in four steps. You work with me directly the whole way, no middlemen.';
 const num = (i) => String(i + 1).padStart(2, '0');
@@ -27,7 +26,6 @@ function Strip() {
   const track = useRef(null);
   const [dist, setDist] = useState(0);
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ['start start', 'end end'] });
-  useScenePlayer(ref, 4);
 
   useLayoutEffect(() => {
     const measure = () => setDist(Math.max(0, track.current.scrollWidth - window.innerWidth));

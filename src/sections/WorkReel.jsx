@@ -13,7 +13,6 @@ import { kindLabel, projects } from '../data/site.js';
 import { ease, spring } from '../motion.js';
 import SplitTitle from '../components/SplitTitle.jsx';
 import Scramble from '../components/Scramble.jsx';
-import { useScenePlayer } from '../scenePlayer.js';
 
 const N = projects.length;
 const img = (p) => `${import.meta.env.BASE_URL}work/${p.img}`;
@@ -43,7 +42,6 @@ export default function WorkReel() {
   const reduced = useReducedMotion();
   const [active, setActive] = useState(0);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end end'] });
-  useScenePlayer(ref, N * 0.6);
 
   useMotionValueEvent(scrollYProgress, 'change', (p) => {
     const i = Math.min(N - 1, Math.max(0, Math.floor(p * N)));

@@ -1,7 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { projects } from '../data/site.js';
-import { useScenePlayer } from '../scenePlayer.js';
 
 const img = (p) => `${import.meta.env.BASE_URL}work/${p.img}`;
 // Every row shows every project, each starting at a different one
@@ -30,7 +29,6 @@ export default function Portal() {
   const [origin, setOrigin] = useState('50% 50%');
   const reduced = useReducedMotion();
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ['start start', 'end end'] });
-  useScenePlayer(ref, 2.5);
 
   useLayoutEffect(() => {
     if (reduced) return;

@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { contact, plans, projects } from '../data/site.js';
-import { useScenePlayer } from '../scenePlayer.js';
 
 const names = (kind) => projects.filter((p) => p.kind === kind).map((p) => p.name);
 
@@ -40,7 +39,6 @@ export default function Credits() {
   const ref = useRef(null);
   const reduced = useReducedMotion();
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ['start start', 'end end'] });
-  useScenePlayer(ref, 4);
   const roll = useRef(null);
   // Starts just below the screen and rolls until the last line has left the top
   const y = useTransform(p, (v) => {

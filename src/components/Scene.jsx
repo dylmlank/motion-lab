@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react';
 import { motion, useInView, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from 'motion/react';
-import { useScenePlayer } from '../scenePlayer.js';
 
 const BASE = import.meta.env.BASE_URL;
 const FRAMES = 120;
@@ -51,7 +50,6 @@ export default function Scene() {
   const reduced = useReducedMotion();
   const near = useInView(ref, { margin: '150% 0px', once: true });
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ['start start', 'end end'] });
-  useScenePlayer(ref, 4);
 
   const draw = (i) => {
     const c = canvas.current;

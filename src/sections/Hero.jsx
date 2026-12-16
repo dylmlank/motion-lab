@@ -15,7 +15,6 @@ import { ease, seeded, spring } from '../motion.js';
 import Scramble from '../components/Scramble.jsx';
 import Spin3D from '../components/Spin3D.jsx';
 import Warp from '../components/Warp.jsx';
-import { useScenePlayer } from '../scenePlayer.js';
 
 const FRAMES = 96;
 const BASE = import.meta.env.BASE_URL;
@@ -180,7 +179,6 @@ export default function Hero({ onIntroDone }) {
   const [intro, setIntro] = useState(!reduced);
   const introOver = useRef(reduced);
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ['start start', 'end end'] });
-  useScenePlayer(ref, 3);
 
   const frame = useMotionValue(0);
   const count = useMotionValue(0);

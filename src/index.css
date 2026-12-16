@@ -465,7 +465,7 @@ html.has-cursor input, html.has-cursor textarea, html.has-cursor select { cursor
 
 /* ---------- Round 6: cinematic ---------- */
 /* Desk scene: a Blender camera move scrubbed by scroll */
-.scene { position: relative; height: 420vh; background: #000; }
+.scene { position: relative; height: 320vh; background: #000; }
 .scene__pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: #000; }
 .scene__film { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .scene__vignette { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 50%, transparent 55%, rgb(0 0 0 / 0.55) 100%); }
@@ -498,7 +498,7 @@ html.has-cursor input, html.has-cursor textarea, html.has-cursor select { cursor
 .scene__caps-still { padding: 28px var(--pad) 60px; display: grid; gap: 10px; color: var(--cream); }
 .scene__caps-still .label { color: var(--orange); margin-right: 10px; }
 @media (max-width: 760px) {
-  .scene { height: 340vh; }
+  .scene { height: 280vh; }
   .scene__bar { height: 8vh; }
   .scene__hud { inset: calc(8vh + 12px) 16px; font-size: 9px; }
   .scene__slate { display: none; }
