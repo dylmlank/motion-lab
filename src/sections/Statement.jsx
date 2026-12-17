@@ -9,7 +9,7 @@ const LINE = 'I build fast, honest websites for local businesses, plus the AI th
 const HIGHLIGHT = new Set(['honest', 'AI']);
 const FACTS = [
   ['Eastside', 'Based in Issaquah, WA. We can meet in person.'],
-  ['1–2 weeks', 'From first call to a live site.'],
+  ['2–7 days', 'To build a site of up to 5 pages.'],
   ['Fixed quote', 'The price we agree on is the price you pay.'],
   ['You own it', 'Your domain, your files, your content.'],
 ];

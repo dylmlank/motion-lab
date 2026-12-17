@@ -16,7 +16,7 @@ const CREDITS = [
   ['3D models', 'Made in Blender'],
   ['Type', 'Anton · JetBrains Mono · Fraunces · Doto'],
   ['Filmed on location', contact.place],
-  ['Runtime', 'Live in 1–2 weeks'],
+  ['Runtime', 'Live in 2–7 days'],
   ['Tickets', `From ${plans[0].price}`],
 ].filter((row) => row.length > 1);
 

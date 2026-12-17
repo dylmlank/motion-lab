@@ -19,7 +19,7 @@ const CAPTIONS = [
   { at: [0.03, 0.2], kicker: 'Scene 02 — The studio', text: 'One person. Every pixel.' },
   { at: [0.25, 0.41], kicker: 'On location', text: 'Made in Issaquah, WA.' },
   { at: [0.46, 0.62], kicker: 'Business plan', text: 'Custom design matched to your brand.' },
-  { at: [0.67, 0.82], kicker: 'Turnaround', text: 'Live in 1–2 weeks.' },
+  { at: [0.67, 0.82], kicker: 'Turnaround', text: 'Live in 2–7 days.' },
   { at: [0.86, 0.99], kicker: 'Now showing', text: 'Websites + AI setups', chip: true },
 ];
 

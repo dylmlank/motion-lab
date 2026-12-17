@@ -47,12 +47,9 @@ export const kindLabel = {
 };
 
 export const plans = [
-  { name: 'Starter', price: '$499', unit: 'launch price, first 3 clients', time: 'About 1 week', items: ['1-page website', 'Mobile-friendly design', 'Contact info, hours & map', 'Basic search engine setup'] },
-  { name: 'Business', price: '$899', unit: 'launch price, first 3 clients', time: 'About 2 weeks', items: ['Up to 5 pages', 'Custom design matched to your brand', 'Contact / quote-request form', 'Google Business Profile setup', 'Photo gallery & social links'], tag: 'Most popular' },
-  { name: 'Custom', price: 'from $1,999', unit: 'quoted per project', time: 'Quoted up front', items: ['Everything in Business', 'Online booking or ordering', 'Larger sites (6+ pages)', 'Special features on request'] },
-  { name: 'Care plan', price: '$49/mo', unit: 'monthly', time: 'Ongoing', items: ['Hosting management', 'Content updates', 'Backups', 'Priority support'] },
-  { name: 'Google profile fix', price: '$299', unit: 'one-time', time: 'A few days', items: ['Audit of your Google Business Profile', 'Written report of what to fix', 'Fixes made for you'] },
-  { name: 'AI setup', price: 'Custom quote', unit: 'per business', time: 'Quoted up front', items: ['Text-back for missed calls and forms', 'Sorts leads by need and urgency', 'Emergency alerts to the owner', 'End-of-day summary'] },
+  { name: 'Starter', price: '$499', unit: 'launch price, first 3 clients', time: '2–4 days', items: ['1-page website', 'Mobile-friendly design', 'Contact info, hours & map', 'Basic search engine setup'] },
+  { name: 'Business', price: '$899', unit: 'launch price, first 3 clients', time: '3–7 days', items: ['Up to 5 pages', 'Custom design matched to your brand', 'Contact / quote-request form', 'Google Business Profile setup', 'Photo gallery & social links'], tag: 'Most popular' },
+  { name: 'Custom', price: 'from $1,999', unit: 'quoted per project', time: 'Agreed up front', items: ['Everything in Business', 'Online booking or ordering', '6 or more pages', 'Special features on request'] },
 ];
 
 export const steps = [
@@ -76,5 +73,5 @@ export const heroFacts = [
   `${projects.length} projects`,
   `From ${plans[0].price.split('–')[0]}`,
   contact.place,
-  'Live in 1–2 weeks', // Starter "about 1 week", Business "about 2 weeks"
+  'Live in 2–7 days', // Starter "2–4 days", Business "3–7 days"
 ];

@@ -19,7 +19,7 @@ export default function Pricing() {
       <Float name="browser" className="model--browser" speed={22} spin={-14} fps={9} />
       <div className="shead">
         <SplitTitle text="Pricing" />
-        <p>Clear ranges up front, and a fixed written quote before any work starts. The price we agree on is the price you pay.</p>
+        <p>Your price depends on two things: how many pages you need, and whether you need online booking or ordering. You get a fixed written quote before any work starts.</p>
       </div>
 
       <table className="sheet">
@@ -66,6 +66,9 @@ export default function Pricing() {
         <span><b>Founding-client offer:</b> the first 3 local businesses get launch pricing. Mention it when you reach out.</span>
         <span><b>Payment:</b> half up front, the rest when your site launches and you're happy with it.</span>
         <span><b>After launch:</b> small fixes are free for the first 30 days.</span>
+        <span><b>Optional care plan:</b> $49/month for hosting, content updates, backups and priority support.</span>
+        <span><b>Other help:</b> Google profile fix, $299 one-time. AI text-back setup, custom quote.</span>
+        <span>Prices don&apos;t include sales tax.</span>
       </div>
       <Torn side="bottom" seed={31} />
     </section>
