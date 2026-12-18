@@ -20,7 +20,7 @@ const CAPTIONS = [
   { at: [0.25, 0.41], kicker: 'On location', text: 'Made in Issaquah, WA.' },
   { at: [0.46, 0.62], kicker: 'Business plan', text: 'Custom design matched to your brand.' },
   { at: [0.67, 0.82], kicker: 'Turnaround', text: 'Live in 2–7 days.' },
-  { at: [0.86, 0.99], kicker: 'Now showing', text: 'Websites + AI setups', chip: true },
+  { at: [0.86, 0.99], kicker: 'Now showing', text: 'Websites for local businesses', chip: true },
 ];
 
 function Caption({ c, p }) {

@@ -11,7 +11,7 @@ export default function Footer() {
       <Playground />
       <SplitTitle as="p" className="display foot__word" parts={[{ text: 'Dylan' }, { text: 'Lankford', className: 'o' }]} />
       <div className="foot__row label">
-        <span>© 2026 Dylan Lankford · Websites + AI setups · {contact.place}</span>
+        <span>© 2026 Dylan Lankford · Websites for local businesses · {contact.place}</span>
         <span>
           <a href={`mailto:${contact.email}`}><Scramble text={contact.email} /></a> · <a href={`tel:${contact.tel}`}><Scramble text={contact.phone} /></a> ·{' '}
           <a href={contact.github} target="_blank" rel="noopener noreferrer"><Scramble text="GitHub" /></a>

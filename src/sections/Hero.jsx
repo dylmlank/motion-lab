@@ -263,7 +263,7 @@ export default function Hero({ onIntroDone }) {
 
         <div className="hero__meta">
           <motion.p className="hero__tag" style={{ opacity: tagOpacity }}>
-            <span className="hero__late">Websites + AI setups for local businesses</span>
+            <span className="hero__late">Websites for local businesses</span>
           </motion.p>
           <motion.span className="hero__hint label" style={{ opacity: hint }}>
             <span className="hero__late">Scroll ↓</span>

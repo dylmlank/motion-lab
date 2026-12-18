@@ -67,7 +67,6 @@ export default function Pricing() {
         <span><b>Payment:</b> half up front, the rest when your site launches and you're happy with it.</span>
         <span><b>After launch:</b> small fixes are free for the first 30 days.</span>
         <span><b>Optional care plan:</b> $49/month for hosting, content updates, backups and priority support.</span>
-        <span><b>Other help:</b> Google profile fix, $299 one-time. AI text-back setup, custom quote.</span>
         <span>Prices don&apos;t include sales tax.</span>
       </div>
       <Torn side="bottom" seed={31} />

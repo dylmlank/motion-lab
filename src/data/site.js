@@ -23,12 +23,10 @@ export const services = [
   'Redesigns',
   'Mobile-first builds',
   'Local SEO',
-  'Google profile fixes',
-  'AI follow-up',
   'Care plans',
 ];
 
-// kind: client | example | ai | demo
+// kind: client | example | demo
 export const projects = [
   { name: 'V&M Motor Care', kind: 'client', type: 'Auto Detailing', place: 'Issaquah, WA', img: 'vandm-motor-care.jpg', href: live('vandm'), note: 'Full site: service packages, pricing, photo gallery, reviews and contact.' },
   { name: 'Sammamish Mobile Detailing', kind: 'client', type: 'Mobile Detailing', place: 'Sammamish, WA', img: 'sammamish-detailing.jpg', href: live('sammamish'), note: '"We come to you" detailing: services, how it works, service area and booking.' },
@@ -36,13 +34,11 @@ export const projects = [
   { name: 'Ironcrest Roofing', kind: 'example', type: 'Roofing', place: 'Example', img: 'ironcrest-roofing.jpg', href: live('ironcrest-roofing'), note: 'A roofer, fictional, drawn like an architect\'s plan. Weather runs off the roof, six layers peel apart in 3D, and you can spin a roof in four materials.' },
   { name: 'Velvet Chrome', kind: 'example', type: 'Hair Studio', place: 'Example', img: 'velvet-chrome.jpg', href: live('velvet-chrome'), note: 'A hair studio, fictional. Flowing strands that part around your cursor and a color picker that recolors the whole site.' },
   { name: 'Hearth & Crumb', kind: 'example', type: 'Café & Bakery', place: 'Example', img: 'cafe-example.jpg', href: live('cafe'), note: 'A design example for a fictional café, not a real client.' },
-  { name: 'Lead Catcher', kind: 'ai', type: 'AI follow-up', place: 'Demo', img: 'lead-catcher.jpg', href: null, note: 'Missed a call? The customer gets a text back in seconds. Claude sorts what they need, flags emergencies and sends the owner a daily summary.' },
 ];
 
 export const kindLabel = {
   client: 'Real client',
   example: 'Example site',
-  ai: 'AI setup',
   demo: 'Free demo, not a client',
 };
 
@@ -65,7 +61,7 @@ export const reviews = [
   { quote: "Since launching, the website has brought in new customers and handles the questions we used to answer over and over. Everything runs better — it's boosted both our customer experience and our productivity.", who: 'Sammamish Mobile Detailing', what: 'Mobile Detailing · Sammamish, WA' },
 ];
 
-export const needs = ['Not sure yet', 'Starter site', 'Business site', 'Custom site', 'Redesign of my site', 'AI setup', 'Google profile fix', 'Care plan'];
+export const needs = ['Not sure yet', 'Starter site', 'Business site', 'Custom site', 'Redesign of my site', 'Care plan'];
 export const budgets = ['Not sure', 'Under $1,000', '$1,000–$1,600', '$1,600–$2,500', '$2,500+'];
 
 // Floating labels in the hero, built from the facts above so they can't drift out of date.

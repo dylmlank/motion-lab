@@ -5,8 +5,8 @@ import Spin3D from '../components/Spin3D.jsx';
 import Float from '../components/Float.jsx';
 import { ease } from '../motion.js';
 
-const LINE = 'I build fast, honest websites for local businesses, plus the AI that texts your customers back when you can’t pick up.';
-const HIGHLIGHT = new Set(['honest', 'AI']);
+const LINE = 'I build fast, honest websites for local businesses, from the first sketch to the day it goes live.';
+const HIGHLIGHT = new Set(['honest', 'live']);
 const FACTS = [
   ['Eastside', 'Based in Issaquah, WA. We can meet in person.'],
   ['2–7 days', 'To build a site of up to 5 pages.'],

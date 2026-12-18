@@ -8,7 +8,6 @@ const names = (kind) => projects.filter((p) => p.kind === kind).map((p) => p.nam
 const CREDITS = [
   ['Directed by', 'Dylan Lankford'],
   ['Websites', 'Dylan Lankford'],
-  ['AI setups', 'Dylan Lankford'],
   ['Starring', `${projects.length} projects`],
   ['Client work', ...names('client')],
   ['Example sites', ...names('example')],
