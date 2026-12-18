@@ -2,7 +2,7 @@
 const live = (path) => `https://dylmlank.github.io/web-design-portfolio/work/${path}/index.html`;
 
 export const contact = {
-  email: 'dylmlank@gmail.com',
+  email: 'lankdyl27@gmail.com',
   phone: '(425) 436-1066',
   tel: '+14254361066',
   place: 'Issaquah, WA',
